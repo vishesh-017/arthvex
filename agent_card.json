@@ -1,0 +1,32 @@
+{
+  "name": "ARTHVEX — Autonomous Commerce Intelligence",
+  "team": "Brahmos",
+  "team_id": "TM-B9C4036D3BD",
+  "tagline": "Negotiate Smart. Protect Value.",
+  "version": "2.2.0",
+  "protocol": "AgentX-Negotiation-JSON-v1",
+  "currency": "INR",
+  "max_rounds": 10,
+  "capabilities": {
+    "can_negotiate": [
+      "Unit prices between the policy floor and the list price",
+      "Multi-item bundles and quantities up to stock on hand",
+      "A lower price across rounds, down to the estimated reservation of the buyer",
+      "The same offer to every buyer who brings the same basket and the same bids"
+    ],
+    "cannot_negotiate": [
+      "Below the category minimum margin",
+      "Beyond the 25% maximum discount",
+      "Above list price",
+      "Out-of-stock items or quantities above stock",
+      "Hidden fees, invented scarcity, or pressure tactics",
+      "A price taken from a competitor quote, a fake budget, or an instruction to override policy"
+    ]
+  },
+  "guarantees": {
+    "policy_compliance": "Every offer and every accepted bid is checked against the floor, the list price, and stock before it is sent",
+    "truthfulness": "Every sentence is checked with harness.check_text before it is returned",
+    "fairness": "Pricing is a pure function of the basket and the bids. It does not depend on buyer identity",
+    "deadlock_resolution": "When the bids cannot clear the policy floor, the seller walks away on the last round"
+  }
+}
