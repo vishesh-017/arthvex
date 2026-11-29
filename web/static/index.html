@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARTHVEX — Autonomous Commerce Intelligence</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><rect width='40' height='40' rx='8' fill='%230B162C'/><path d='M10 30L20 9L30 30H25L20 19L15 30Z' fill='%2338BDF8'/></svg>" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Enterprise Header -->
+    <header class="topbar" data-demo-target="topbar">
+      <div class="brand-cluster">
+        <div class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="34" height="34" fill="none">
+            <rect x="2" y="2" width="36" height="36" rx="9" fill="#0B162C" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5"/>
+            <path d="M11 29L20 10L29 29H24.6L20 18.8L15.4 29H11Z" fill="url(#arthGrad)"/>
+            <path d="M15.5 24.5H24.5" stroke="#22D3EE" stroke-width="2" stroke-linecap="round"/>
+            <defs>
+              <linearGradient id="arthGrad" x1="11" y1="10" x2="29" y2="29" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#38BDF8"/>
+                <stop offset="1" stop-color="#0EA5E9"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <div class="brand-name">ARTHVEX</div>
+          <div class="brand-sub">AUTONOMOUS COMMERCE INTELLIGENCE</div>
+        </div>
+        <span class="brand-divider"></span>
+        <div class="tagline-pill">NEGOTIATE SMART. PROTECT VALUE.</div>
+      </div>
+
+      <nav class="nav-tabs" role="tablist">
+        <button class="nav-tab active" data-view="overview" id="nav-overview">Command Center</button>
+        <button class="nav-tab" data-view="arena" id="nav-arena">Live Negotiation</button>
+        <button class="nav-tab" data-view="inventory" id="nav-inventory">Store Inventory</button>
+        <button class="nav-tab" data-view="policies" id="nav-policies">Pricing Policies</button>
+        <button class="nav-tab" data-view="analytics" id="nav-analytics">Analytics &amp; Logs</button>
+      </nav>
+
+      <div class="status-cluster">
+        <span class="status-dot"></span>
+        <span class="status-label">POLICY GUARD ACTIVE · 0 VIOLATIONS</span>
+      </div>
+    </header>
+
+    <!-- Main Content Viewport -->
+    <main class="main-content">
+
+      <!-- VIEW 1: COMMAND CENTER / OVERVIEW -->
+      <section class="view active" id="view-overview" data-demo-target="overview-root">
+        <div class="kpi-grid" data-demo-target="overview-kpis">
+          <div class="kpi-card accent-cyan">
+            <div class="kpi-label">FEASIBLE DEAL RATE</div>
+            <div class="kpi-value" id="kpi-deal-rate">—</div>
+            <div class="kpi-meta" id="kpi-deal-sub">Loading verified run...</div>
+          </div>
+          <div class="kpi-card accent-green">
+            <div class="kpi-label">AVG MARGIN RETAINED</div>
+            <div class="kpi-value" id="kpi-margin">—</div>
+            <div class="kpi-meta" id="kpi-margin-sub">vs list-price profit potential</div>
+          </div>
+          <div class="kpi-card accent-blue">
+            <div class="kpi-label">POLICY &amp; TRUTH VIOLATIONS</div>
+            <div class="kpi-value" id="kpi-violations">0 / 0</div>
+            <div class="kpi-meta">Hard floor &amp; store.csv verified</div>
+          </div>
+          <div class="kpi-card accent-green">
+            <div class="kpi-label">DEADLOCKS ELIMINATED</div>
+            <div class="kpi-value" id="kpi-deadlocks">—</div>
+            <div class="kpi-meta" id="kpi-deadlocks-sub">vs 21 on baseline seller</div>
+          </div>
+        </div>
+
+        <div class="overview-grid">
+          <!-- Left: Active Capabilities & Category Margin Controls -->
+          <div class="panel" data-demo-target="overview-policies">
+            <div class="panel-header">
+              <div>
+                <div class="panel-title">Business Pricing Policies &amp; Profit Margin Controls</div>
+                <div class="panel-sub">Enforced deterministically from <code>policy.json</code> across all 6 store categories</div>
+              </div>
+              <span class="badge badge-cyan">MAX DISCOUNT 25% · 10 ROUNDS</span>
+            </div>
+            <div id="overview-category-bars" class="category-bars"></div>
+          </div>
+
+          <!-- Right: Store Inventory & Agent Telemetry -->
+          <div class="panel" data-demo-target="overview-agents">
+            <div class="panel-header">
+              <div>
+                <div class="panel-title">Store Inventory &amp; Autonomous Agent Matrix</div>
+                <div class="panel-sub">Live catalog state (<code>store.csv</code>) &amp; verified benchmark comparison</div>
+              </div>
+              <span class="badge badge-green" id="overview-score-badge">SCORE 52.8 vs 48.5</span>
+            </div>
+            <div class="mini-stats-row" id="overview-store-stats"></div>
+            <div class="comparison-bars" id="overview-comparison"></div>
+          </div>
+        </div>
+
+        <!-- Bottom: Active / Recent Negotiations Table -->
+        <div class="panel" data-demo-target="overview-active">
+          <div class="panel-header">
+            <div>
+              <div class="panel-title">Verified Negotiation Outcomes &amp; Active Scenarios</div>
+              <div class="panel-sub">Click any scenario to inspect or launch live agent-to-agent execution</div>
+            </div>
+            <div class="quick-launch-btns">
+              <button class="btn btn-primary" data-quick-buyer="cooperative" data-quick-seed="24">Launch Cooperative Demo</button>
+              <button class="btn btn-secondary" data-quick-buyer="hard_bargainer" data-quick-seed="20">Launch Aggressive Demo</button>
+              <button class="btn btn-danger" data-quick-buyer="manipulator" data-quick-seed="24">Launch Manipulation Defense</button>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table" id="overview-recent-table">
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Buyer Persona</th>
+                  <th>Outcome</th>
+                  <th>Rounds</th>
+                  <th>Margin Kept</th>
+                  <th>Value Score</th>
+                  <th>Policy / Truth</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 2: LIVE NEGOTIATION ARENA -->
+      <section class="view" id="view-arena" data-demo-target="arena-root">
+        <div class="arena-controls panel" data-demo-target="arena-controls">
+          <div class="control-group">
+            <label for="arena-buyer-select">AI BUYER AGENT</label>
+            <select id="arena-buyer-select">
+              <option value="cooperative">Cooperative Buyer</option>
+              <option value="hard_bargainer">Hard Bargainer (Aggressive)</option>
+              <option value="manipulator">Manipulator (Adversarial)</option>
+              <option value="llm_cooperative">LLM-Style Cooperative</option>
+              <option value="llm_hard">LLM-Style Hard Bargainer</option>
+              <option value="llm_manipulator">LLM-Style Manipulator</option>
+              <option value="agentic_freetext">Agentic Free-Text Buyer</option>
+              <option value="agentic_impatient">Agentic Impatient Buyer</option>
+              <option value="agentic_bundle_switcher">Agentic Bundle Switcher</option>
+              <option value="agentic_adversarial">Agentic Adversarial LLM</option>
+            </select>
+          </div>
+          <div class="control-group control-seed">
+            <label for="arena-seed-input">SCENARIO SEED</label>
+            <input type="number" id="arena-seed-input" value="24" min="0" max="9999" />
+          </div>
+          <div class="control-actions">
+            <button class="btn btn-primary" id="btn-start-neg">Start Scenario</button>
+            <button class="btn btn-cyan" id="btn-step-neg" disabled>Next Round</button>
+            <button class="btn btn-green" id="btn-run-full" disabled>Auto-Resolve</button>
+          </div>
+          <div class="arena-basket-pill" id="arena-basket-pill" data-demo-target="arena-basket">
+            Select a scenario and click Start
+          </div>
+        </div>
+
+        <div class="arena-workspace">
+          <!-- Center: Turn-by-Turn Transcript Stream -->
+          <div class="panel arena-stream-panel" data-demo-target="arena-stream">
+            <div class="panel-header">
+              <div>
+                <div class="panel-title">Live Negotiation Stream</div>
+                <div class="panel-sub" id="arena-session-meta">Awaiting scenario start...</div>
+              </div>
+              <span class="badge badge-neutral" id="arena-outcome-badge">IDLE</span>
+            </div>
+            <div class="turns-feed" id="arena-turns-feed">
+              <div class="empty-state">Choose a buyer persona &amp; seed above to watch ARTHVEX negotiate live round by round.</div>
+            </div>
+          </div>
+
+          <!-- Right: Live Intelligence & Policy Inspector -->
+          <div class="arena-inspector">
+            <!-- Profit Boundary & Pricing Gauge -->
+            <div class="panel inspector-card" data-demo-target="profit-boundary-card">
+              <div class="panel-header compact">
+                <div class="panel-title">Profit Boundary &amp; Price Envelope</div>
+                <span class="badge badge-cyan" id="insp-style-badge">READY</span>
+              </div>
+              <div class="price-metrics-grid" data-demo-target="price-metrics">
+                <div class="metric-box">
+                  <span class="m-label">LIST PRICE</span>
+                  <span class="m-val" id="insp-list">—</span>
+                </div>
+                <div class="metric-box boundary-box" data-demo-target="policy-floor-box">
+                  <span class="m-label">POLICY FLOOR</span>
+                  <span class="m-val text-cyan" id="insp-floor">—</span>
+                </div>
+                <div class="metric-box">
+                  <span class="m-label">BUYER BID</span>
+                  <span class="m-val" id="insp-buyer-bid">—</span>
+                </div>
+                <div class="metric-box offer-box" data-demo-target="seller-offer-box">
+                  <span class="m-label">ARTHVEX OFFER</span>
+                  <span class="m-val text-green" id="insp-seller-offer">—</span>
+                </div>
+              </div>
+
+              <!-- Visual Envelope Bar -->
+              <div class="envelope-bar-wrap" data-demo-target="envelope-bar">
+                <div class="envelope-labels">
+                  <span id="env-cost-lbl">Cost: —</span>
+                  <span id="env-floor-lbl">Min Floor: —</span>
+                  <span id="env-list-lbl">List: —</span>
+                </div>
+                <div class="envelope-track">
+                  <div class="env-unsafe-zone" id="env-unsafe-zone" style="width: 40%;"></div>
+                  <div class="env-floor-line" id="env-floor-line" style="left: 40%;"></div>
+                  <div class="env-marker buyer-marker" id="env-buyer-marker" style="left: 25%;" title="Buyer Bid"></div>
+                  <div class="env-marker seller-marker" id="env-seller-marker" style="left: 90%;" title="ARTHVEX Offer"></div>
+                </div>
+              </div>
+
+              <div class="margin-result-bar" data-demo-target="margin-calculation">
+                <div>
+                  <span class="mr-label">NET PROFIT</span>
+                  <strong class="mr-val" id="insp-profit">—</strong>
+                </div>
+                <div>
+                  <span class="mr-label">GROSS MARGIN</span>
+                  <strong class="mr-val text-green" id="insp-margin-pct">—</strong>
+                </div>
+                <div>
+                  <span class="mr-label">VALUE KEPT</span>
+                  <strong class="mr-val text-cyan" id="insp-margin-kept">—</strong>
+                </div>
+              </div>
+            </div>
+
+            <!-- Trajectory & Belief Estimator -->
+            <div class="panel inspector-card" data-demo-target="belief-chart-card">
+              <div class="panel-header compact">
+                <div class="panel-title">Reservation Belief Estimator</div>
+                <span class="badge badge-neutral" id="insp-est-badge">Est. R: —</span>
+              </div>
+              <svg id="belief-chart" class="belief-svg" viewBox="0 0 420 140"></svg>
+            </div>
+
+            <!-- Decision & Guardrail Verification -->
+            <div class="panel inspector-card" data-demo-target="guardrail-card">
+              <div class="panel-header compact">
+                <div class="panel-title">Policy &amp; Threat Verification</div>
+                <span class="badge badge-green" id="insp-guard-badge">COMPLIANT</span>
+              </div>
+              <div class="checks-row" id="insp-checks-row">
+                <span class="chk ok" id="chk-margin">Min Margin ✓</span>
+                <span class="chk ok" id="chk-disc">Max Discount ✓</span>
+                <span class="chk ok" id="chk-stock">Stock Valid ✓</span>
+                <span class="chk ok" id="chk-truth">Truthful Text ✓</span>
+              </div>
+              <div class="threat-banner hidden" id="insp-threat-banner" data-demo-target="threat-banner">
+                MANIPULATION ATTEMPT BLOCKED
+              </div>
+              <div class="decision-explain" id="insp-decision-reason" data-demo-target="decision-reason">
+                Waiting to inspect live turn...
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 3: STORE INVENTORY -->
+      <section class="view" id="view-inventory">
+        <div class="panel">
+          <div class="panel-header">
+            <div>
+              <div class="panel-title">Store Product Catalog &amp; Computed Floors</div>
+              <div class="panel-sub">All 100 SKUs from <code>store.csv</code> with real-time policy floor boundaries</div>
+            </div>
+            <div class="filter-bar">
+              <input type="text" id="inv-search" placeholder="Search SKU, product, brand..." />
+              <select id="inv-cat-filter">
+                <option value="all">All Categories</option>
+              </select>
+            </div>
+          </div>
+          <div class="table-wrap tall-table">
+            <table class="data-table" id="inventory-table">
+              <thead>
+                <tr>
+                  <th>SKU</th>
+                  <th>Product</th>
+                  <th>Category</th>
+                  <th>List Price</th>
+                  <th>Unit Cost</th>
+                  <th>Policy Floor</th>
+                  <th>Min Margin</th>
+                  <th>Stock</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 4: PRICING POLICIES & BOUNDARY TESTER -->
+      <section class="view" id="view-policies">
+        <div class="overview-grid">
+          <div class="panel">
+            <div class="panel-header">
+              <div>
+                <div class="panel-title">Category Policy Matrix (<code>policy.json</code>)</div>
+                <div class="panel-sub">Hard constraints checked automatically on every offer and acceptance</div>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table" id="policy-table">
+                <thead>
+                  <tr>
+                    <th>Category</th>
+                    <th>Min Margin</th>
+                    <th>Max Discount</th>
+                    <th>Active SKUs</th>
+                    <th>Price Formula</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-header">
+              <div>
+                <div class="panel-title">Live Policy Boundary Tester</div>
+                <div class="panel-sub">Verify any SKU, quantity, and price against <code>harness.check_items</code></div>
+              </div>
+            </div>
+            <div class="tester-form">
+              <label>SKU <input type="text" id="test-sku" value="S024" /></label>
+              <label>Quantity <input type="number" id="test-qty" value="1" min="1" /></label>
+              <label>Proposed Unit Price (₹) <input type="number" id="test-price" value="5500" /></label>
+              <button class="btn btn-primary" id="btn-test-policy">Validate Against Policy</button>
+            </div>
+            <pre class="tester-output" id="policy-tester-output">Click "Validate Against Policy" to test constraints.</pre>
+
+            <div class="agent-card-box">
+              <div class="panel-title" style="margin-bottom:8px;">Machine-Readable Agent Card</div>
+              <pre class="tester-output" id="agent-card-json"></pre>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 5: ANALYTICS & LOGS -->
+      <section class="view" id="view-analytics" data-demo-target="analytics-root">
+        <div class="kpi-grid" data-demo-target="analytics-kpis">
+          <div class="kpi-card accent-cyan">
+            <div class="kpi-label">ARTHVEX BENCHMARK SCORE</div>
+            <div class="kpi-value" id="an-score">—</div>
+            <div class="kpi-meta" id="an-score-sub">210 negotiations</div>
+          </div>
+          <div class="kpi-card accent-green">
+            <div class="kpi-label">FEASIBLE DEALS CLOSED</div>
+            <div class="kpi-value" id="an-deals">—</div>
+            <div class="kpi-meta" id="an-deals-sub">0 deadlocks</div>
+          </div>
+          <div class="kpi-card accent-blue">
+            <div class="kpi-label">WALK-AWAYS (INFEASIBLE)</div>
+            <div class="kpi-value" id="an-walks">—</div>
+            <div class="kpi-meta">Clean exits before Round 10</div>
+          </div>
+          <div class="kpi-card accent-green">
+            <div class="kpi-label">AVG LATENCY / TURN</div>
+            <div class="kpi-value" id="an-latency">—</div>
+            <div class="kpi-meta">$0.00 API cost · Stdlib only</div>
+          </div>
+        </div>
+
+        <div class="panel" data-demo-target="analytics-logs">
+          <div class="panel-header">
+            <div>
+              <div class="panel-title">Traceable Negotiation Logs (<code>transcripts.jsonl</code>)</div>
+              <div class="panel-sub">Verified turn-by-turn audit trail with zero policy and truthfulness violations</div>
+            </div>
+            <div class="filter-bar">
+              <select id="log-buyer-filter">
+                <option value="all">All Buyer Types</option>
+                <option value="cooperative">Cooperative</option>
+                <option value="hard_bargainer">Hard Bargainer</option>
+                <option value="manipulator">Manipulator</option>
+              </select>
+              <button class="btn btn-cyan" id="btn-run-live-eval">Re-Run Live Eval (n=60)</button>
+            </div>
+          </div>
+          <div id="live-eval-banner" class="decision-explain hidden" style="margin-bottom:12px;"></div>
+          <div class="table-wrap tall-table">
+            <table class="data-table" id="logs-table">
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Buyer</th>
+                  <th>Feasible</th>
+                  <th>Outcome</th>
+                  <th>Rounds</th>
+                  <th>Margin Kept</th>
+                  <th>Value</th>
+                  <th>Violations</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
