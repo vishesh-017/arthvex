@@ -78,4 +78,4 @@ Replies state the offer total, the saving against list when there is one, and st
 
 Selling every feasible basket at the true reservation would score about 60 on seed 0. The gap from 59.2 to 60 is the ₹4 rounding margin on each closed deal. The last two rows are our own stress suites, not the official score. `llm_style_buyers.py` and `agentic_buyers.py` define them.
 
-Latency on `evaluate.py`: 1.1 ms/turn, p95 2.8 ms. Cost: ₹0 per negotiation.
+Latency on `evaluate.py`: 0.50 ms/turn, p95 0.98 ms. Cost: ₹0 per negotiation.

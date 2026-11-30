@@ -4,6 +4,7 @@
   <br/><br/>
 
   <p>
+    <a href="https://arthvex.onrender.com/"><img src="https://img.shields.io/badge/Live_Demo-arthvex.onrender.com-10B981?style=for-the-badge&labelColor=0B162D" alt="Live Demo"/></a>
     <img src="https://img.shields.io/badge/Python-3.9%2B_Stdlib-38BDF8?style=for-the-badge&logo=python&logoColor=white&labelColor=0B162D" alt="Python 3.9+"/>
     <img src="https://img.shields.io/badge/Inference_Cost-%E2%82%B90_%2F_Turn-10B981?style=for-the-badge&labelColor=0B162D" alt="Zero API Cost"/>
     <img src="https://img.shields.io/badge/Feasible_Deals-100.0%25_(162%2F162)-22D3EE?style=for-the-badge&labelColor=0B162D" alt="100% Feasible Closure"/>
@@ -17,6 +18,7 @@
   </p>
 
   <p>
+    <a href="https://arthvex.onrender.com/"><strong>Live Demo</strong></a> •
     <a href="#verified-benchmarks">Benchmarks</a> •
     <a href="#system-architecture">Architecture</a> •
     <a href="#adversarial-defense-matrix">Adversarial Guard</a> •
@@ -99,6 +101,8 @@ For deep architectural formulas and math proofs, see [`docs/ARCHITECTURE.md`](do
 ---
 
 ## ARTHVEX Command Center
+
+> **Live Deployment:** **[https://arthvex.onrender.com/](https://arthvex.onrender.com/)**
 
 The repository includes an interactive FastAPI backend ([`web/arthvex_server.py`](web/arthvex_server.py)) and dark-mode enterprise interface ([`web/static/`](web/static/)) wired directly to `my_seller.py`, `harness.py`, `evaluate.py`, and `store.csv`:
 
