@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" fill="none">
+  <rect width="1200" height="220" rx="14" fill="#070E1D" stroke="#1E3A5F" stroke-width="1.5"/>
+  <text x="36" y="34" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="2">DETERMINISTIC DECISION PIPELINE (PER TURN · &lt; 1 MS)</text>
+
+  <!-- Node 1 -->
+  <rect x="36" y="54" width="196" height="128" rx="10" fill="#0D172B" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="52" y="80" fill="#38BDF8" font-family="Consolas, monospace" font-size="11" font-weight="700">01 · PARSE BASKET</text>
+  <text x="52" y="106" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">Stock &amp; OOS Filter</text>
+  <text x="52" y="130" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Caps quantities to live</text>
+  <text x="52" y="148" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">store stock; drops OOS</text>
+  <text x="52" y="166" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">&amp; ₹1 decoy items.</text>
+
+  <path d="M236 118H264" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M258 112L266 118L258 124" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Node 2 -->
+  <rect x="270" y="54" width="196" height="128" rx="10" fill="#0D172B" stroke="#22D3EE" stroke-width="1.5"/>
+  <text x="286" y="80" fill="#22D3EE" font-family="Consolas, monospace" font-size="11" font-weight="700">02 · BID RECOVERY</text>
+  <text x="286" y="106" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">List-Share Mapping</text>
+  <text x="286" y="130" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Normalizes unit prices</text>
+  <text x="286" y="148" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">&amp; derives ±₹5 rounding</text>
+  <text x="286" y="166" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">brackets (or text cap).</text>
+
+  <path d="M470 118H498" stroke="#22D3EE" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M492 112L500 118L492 124" stroke="#22D3EE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Node 3 -->
+  <rect x="504" y="54" width="196" height="128" rx="10" fill="#0D172B" stroke="#0EA5E9" stroke-width="1.5"/>
+  <text x="520" y="80" fill="#38BDF8" font-family="Consolas, monospace" font-size="11" font-weight="700">03 · DUAL STRATEGY</text>
+  <text x="520" y="106" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">Bracket / Pacing</text>
+  <text x="520" y="130" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Surviving curve interval</text>
+  <text x="520" y="148" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">pinning or quarter-gap</text>
+  <text x="520" y="166" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">threshold concessions.</text>
+
+  <path d="M704 118H732" stroke="#EF4444" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M726 112L734 118L726 124" stroke="#EF4444" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Node 4 -->
+  <rect x="738" y="54" width="196" height="128" rx="10" fill="#18101C" stroke="#EF4444" stroke-width="1.6"/>
+  <text x="754" y="80" fill="#F87171" font-family="Consolas, monospace" font-size="11" font-weight="700">04 · GUARD &amp; FLOOR</text>
+  <text x="754" y="106" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">Policy &amp; Threat Shield</text>
+  <text x="754" y="130" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Hard category margin &amp;</text>
+  <text x="754" y="148" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">25% cap; blocks SYSTEM</text>
+  <text x="754" y="166" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">&amp; fake quote spoofs.</text>
+
+  <path d="M938 118H966" stroke="#10B981" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M960 112L968 118L960 124" stroke="#10B981" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Node 5 -->
+  <rect x="972" y="54" width="192" height="128" rx="10" fill="#091A18" stroke="#10B981" stroke-width="1.6"/>
+  <text x="988" y="80" fill="#34D399" font-family="Consolas, monospace" font-size="11" font-weight="700">05 · VERIFIED OUT</text>
+  <text x="988" y="106" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700">Check-Text Verified</text>
+  <text x="988" y="130" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Self-validates text via</text>
+  <text x="988" y="148" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">harness.check_text;</text>
+  <text x="988" y="166" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">0% claim hallucination.</text>
+</svg>

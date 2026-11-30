@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050A15"/>
+      <stop offset="55%" stop-color="#0A152C"/>
+      <stop offset="100%" stop-color="#0E1D3B"/>
+    </linearGradient>
+    <radialGradient id="glowL" cx="240" cy="80" r="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowR" cx="980" cy="250" r="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glowL)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glowR)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="15" stroke="#1E3A5F" stroke-width="1.5"/>
+
+  <!-- Top accent hairline -->
+  <line x1="60" y1="2" x2="1140" y2="2" stroke="#22D3EE" stroke-width="2" stroke-opacity="0.65"/>
+
+  <!-- Hero Emblem -->
+  <g transform="translate(88, 72)">
+    <rect x="0" y="0" width="96" height="96" rx="20" fill="#0A1428" stroke="#38BDF8" stroke-width="2.2"/>
+    <path d="M48 20L24 72H35.5L48 44L60.5 72H72L48 20Z" fill="#38BDF8"/>
+    <rect x="35" y="54" width="26" height="6" rx="2.5" fill="#22D3EE"/>
+  </g>
+
+  <!-- Wordmark & Tagline -->
+  <text x="212" y="114" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="10">ARTHVEX</text>
+  <text x="214" y="143" fill="#38BDF8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="4">AUTONOMOUS COMMERCE INTELLIGENCE</text>
+
+  <rect x="214" y="160" width="320" height="30" rx="6" fill="#0EA5E9" fill-opacity="0.12" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="231" y="180" fill="#67E8F9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="2.2">NEGOTIATE SMART. PROTECT VALUE.</text>
+
+  <!-- Right Side Value Statement -->
+  <rect x="756" y="72" width="360" height="118" rx="12" fill="#0B162D" fill-opacity="0.85" stroke="#1E3A5F" stroke-width="1.2"/>
+  <text x="780" y="102" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.8">CORE PRINCIPLE</text>
+  <text x="780" y="130" fill="#F1F5F9" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15.5" font-weight="600">Most AI agents are built to close deals.</text>
+  <text x="780" y="156" fill="#22D3EE" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15.5" font-weight="700">ARTHVEX is built to close the right deals.</text>
+  <text x="780" y="177" fill="#64748B" font-family="Consolas, monospace" font-size="11">Pure Python Stdlib · Zero API Cost · Deterministic</text>
+
+  <!-- Bottom 4 Telemetry Strip -->
+  <g transform="translate(88, 224)">
+    <rect x="0" y="0" width="245" height="62" rx="9" fill="#0B162D" stroke="#1E3A5F" stroke-width="1.2"/>
+    <text x="18" y="25" fill="#10B981" font-family="Consolas, monospace" font-size="21" font-weight="700">59.2 / ~60</text>
+    <text x="18" y="45" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Dev Score (vs 48.5 Baseline)</text>
+
+    <rect x="261" y="0" width="245" height="62" rx="9" fill="#0B162D" stroke="#1E3A5F" stroke-width="1.2"/>
+    <text x="279" y="25" fill="#22D3EE" font-family="Consolas, monospace" font-size="21" font-weight="700">100.0%</text>
+    <text x="279" y="45" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Feasible Closure (162 / 162)</text>
+
+    <rect x="522" y="0" width="245" height="62" rx="9" fill="#0B162D" stroke="#1E3A5F" stroke-width="1.2"/>
+    <text x="540" y="25" fill="#38BDF8" font-family="Consolas, monospace" font-size="21" font-weight="700">0 / 0</text>
+    <text x="540" y="45" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Violations &amp; Deadlocks</text>
+
+    <rect x="783" y="0" width="245" height="62" rx="9" fill="#0B162D" stroke="#1E3A5F" stroke-width="1.2"/>
+    <text x="801" y="25" fill="#10B981" font-family="Consolas, monospace" font-size="21" font-weight="700">0.50 ms</text>
+    <text x="801" y="45" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600">Mean Turn Latency · ₹0 API Cost</text>
+  </g>
+</svg>
